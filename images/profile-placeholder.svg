@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+  <title id="title">Profile placeholder illustration</title>
+  <desc id="desc">A simple illustrated person avatar on a soft background.</desc>
+  <rect width="360" height="360" rx="28" fill="#e8eef7"/>
+  <circle cx="180" cy="132" r="68" fill="#f0c7a4"/>
+  <path d="M111 130c0-58 31-91 75-91 48 0 75 36 70 93-18-22-40-34-71-34-28 0-53 12-74 32z" fill="#26364a"/>
+  <path d="M64 330c9-79 54-119 116-119s107 40 116 119" fill="#315b83"/>
+  <path d="M145 173c10 8 21 12 35 12s25-4 35-12" fill="none" stroke="#9b5d4a" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="155" cy="137" r="5" fill="#26364a"/>
+  <circle cx="205" cy="137" r="5" fill="#26364a"/>
+</svg>
